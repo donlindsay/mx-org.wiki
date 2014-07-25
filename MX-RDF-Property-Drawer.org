@@ -1,0 +1,10 @@
+* +BEGIN_EXAMPLE owl2-rdfs property drawer
+**  :owl2-rdfs:
+**  :doc-string "owl2 and rdfs markup element drawer"
+**  :type drawer
+**  :end:
+** #+END_EXAMPLE
+
+** #+property: mx-rdf_all          mx-rdfs-type
+** #+property: mx-rdf+             mx-n3-predicate
+** #+property: mx-rdf+             rdfs-type
