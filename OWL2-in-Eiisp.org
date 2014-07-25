@@ -1,0 +1,8 @@
+***** owl2 in triples						    :rdf:owl:
+****** Annotations
+
+       "... the OWL 2 RDF-Based Semantics includes many semantic
+       conditions that can in a sense be regarded as being
+       "axiomatic", and thus can be considered a replacement for
+       the missing axiomatic triples."
+       [[file:///usr/share/doc/w3-recs/html/www.w3.org/TR/2009/REC-owl2-rdf-based-semantics-20091027/index.html#Appendix:_Axiomatic_Triples_.28Informative.29]]
