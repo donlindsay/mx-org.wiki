@@ -1,15 +1,15 @@
 * startup 
 
-#+startup:  overview hideblocks
+ #+startup:  overview hideblocks
 
 ** drawers 
 
-#+drawer:   hidden state properties owl2-rdfs org-n3 n3
+ #+drawer:   hidden state properties owl2-rdfs org-n3 n3
 
 ** tags 
 
-#+tags:     { @file @buffer @window @frame } 
-#+tags:     { @doc @src @lob } 
-#+tags:     { @import @export @org-n3 }
-#+tags:     org elisp n3 owl2 rdfs prolog lisp shell axiom
-#+tags:     { proof theorem def desc example } grammar
+ #+tags:     { @file @buffer @window @frame } 
+ #+tags:     { @doc @src @lob } 
+ #+tags:     { @import @export @org-n3 }
+ #+tags:     org elisp n3 owl2 rdfs prolog lisp shell axiom
+ #+tags:     { proof theorem def desc example } grammar
