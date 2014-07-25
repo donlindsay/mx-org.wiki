@@ -5,5 +5,3 @@
    Defines a set of standards and proposals for data processing and Linked Data applications.
 ** OWL2 Inference
    Defines a set of axioms and corollaries for expressing relationships, dependencies and inferences.
-
-StartUp
