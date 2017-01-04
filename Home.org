@@ -1,7 +1,1 @@
-* mx-rdf-functions
-** GNU Emacs 
-   A powerful text editor built upon a Lisp-2. The Org Mode package, integrated with Emacs, uses an API for manipulating properties and tags. These properties and tags respond to the API according to 'grammatical rules'. Resource Description Framework RDF defines a set of grammatical rules for data interchange and processing designed to be compliant across a wide array of applications.
-** Resource Description Framework RDF
-   Defines a set of standards and proposals for data processing and Linked Data applications.
-** OWL2 Inference
-   Defines a set of axioms and corollaries for expressing relationships, dependencies and inferences.
+donlindsay.github.io
