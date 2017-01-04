@@ -1,8 +1,0 @@
-#+BEGIN+EXAMPLE:
-(defvar mx-rdf-properties
-  '((mx-rdf_all . mx-rdfs-type)
-    (mx-rdf+ . mx-n3-predicate)
-    (mx-rdf+ . mx-rdf-type)
-    )
-  )
-#+END_EXAMPLE:
